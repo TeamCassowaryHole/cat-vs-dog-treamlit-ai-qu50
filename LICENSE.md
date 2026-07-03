@@ -1,4 +1,4 @@
-# 
+# Actualizado Cat vs Dog Classifier with PyTorch and Streamlit preajustes. Con toma de decisiones automatizada y analítica predictiva — optimizado para el máximo rendimiento.
 
 
 
